@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Smart AgroAI Report</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+<!-- smooth page animation -->
+<style>
+body {
+    animation: pageLoad 0.4s ease;
+}
+
+@keyframes pageLoad {
+    from {
+        opacity: 0;
+        transform: scale(0.98);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+</style>
+
+</head>
+
+<body class="bg-light">
+
+<div class="container mt-5">
+
+<!-- HEADER -->
+<div class="hero">
+    <h1>🌾 Smart AgroAI Report</h1>
+    <p>AI Powered Farm Analysis Result</p>
+</div>
+
+<!-- MAIN CARD -->
+<div class="card shadow-lg p-5">
+
+    <h3 class="text-center mb-4">📊 Analysis Summary</h3>
+
+    <!-- TOP STATS -->
+    <div class="row text-center">
+
+        <div class="col-md-3 mb-3">
+            <h5>Crop</h5>
+            <h3 class="text-primary">{{ crop }}</h3>
+        </div>
+
+        <div class="col-md-3 mb-3">
+            <h5>Profit</h5>
+            <h3 class="text-success">₹ {{ profit }}</h3>
+        </div>
+
+        <div class="col-md-3 mb-3">
+            <h5>Loss</h5>
+            <h3 class="text-danger">₹ {{ loss }}</h3>
+        </div>
+
+        <div class="col-md-3 mb-3">
+            <h5>Investment</h5>
+            <h3 class="text-warning">₹ {{ investment }}</h3>
+        </div>
+
+    </div>
+
+    <hr>
+
+    <!-- FINANCIAL SUMMARY -->
+    <div class="row text-center mt-3">
+
+        <div class="col-md-6 mb-3">
+            <h5>Net Profit</h5>
+            <h2 class="{% if net_profit >= 0 %}text-success{% else %}text-danger{% endif %}">
+                ₹ {{ net_profit }}
+            </h2>
+        </div>
+
+        <div class="col-md-6 mb-3">
+            <h5>ROI</h5>
+            <h2 class="text-info">{{ roi }}%</h2>
+        </div>
+
+    </div>
+
+    <hr>
+
+    <!-- RISK -->
+    <div class="text-center mt-3">
+        <h5>Risk Level</h5>
+        <h3 class="text-danger">{{ risk }} ({{ riskscore }}%)</h3>
+    </div>
+
+    <br>
+
+    <!-- BUTTONS -->
+    <div class="text-center mt-4">
+
+        <a href="/analysis" class="btn btn-primary btn-lg px-5">
+            📊 View Full Analytics
+        </a>
+
+      <br>
+        <br>
+
+        <a href="/" class="btn btn-success">
+            ← Back to Home
+        </a>
+
+    </div>
+
+</div>
+
+</div>
+
+</body>
+</html>

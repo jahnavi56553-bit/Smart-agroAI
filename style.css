@@ -1,0 +1,103 @@
+body {
+    background: #eef3f8;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* ---------------- HERO ---------------- */
+.hero {
+    text-align: center;
+    padding: 40px;
+    background: linear-gradient(135deg, #1f8a70, #2dc653);
+    color: white;
+    border-radius: 20px;
+    margin-bottom: 30px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.hero h1 {
+    font-size: 38px;
+    font-weight: bold;
+}
+
+.hero p {
+    opacity: 0.9;
+    font-size: 16px;
+}
+
+/* ---------------- CARDS ---------------- */
+.card {
+    border: none;
+    border-radius: 18px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+    transition: all 0.3s ease;
+    background: white;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 28px rgba(0,0,0,0.15);
+}
+
+/* ---------------- FORM ---------------- */
+label {
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+.form-control {
+    border-radius: 12px;
+    padding: 10px;
+}
+
+/* ---------------- BUTTONS ---------------- */
+.btn {
+    border-radius: 12px;
+    font-weight: 600;
+    padding: 12px;
+}
+
+.btn-success {
+    background: linear-gradient(135deg, #28a745, #1e7e34);
+    border: none;
+}
+
+.btn-success:hover {
+    background: linear-gradient(135deg, #1e7e34, #145c26);
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, #007bff, #004c99);
+    border: none;
+}
+
+/* ---------------- RESULT NUMBERS ---------------- */
+.text-success { color: #28a745 !important; }
+.text-danger { color: #dc3545 !important; }
+.text-warning { color: #ff9800 !important; }
+.text-info { color: #17a2b8 !important; }
+
+/* ---------------- DASHBOARD GRID ---------------- */
+.container {
+    max-width: 1150px;
+}
+
+/* ---------------- ANIMATION ---------------- */
+.card {
+    animation: fadeUp 0.5s ease;
+}
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ---------------- CHART BOX ---------------- */
+canvas {
+    max-height: 320px;
+}
